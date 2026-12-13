@@ -1,0 +1,27 @@
+{
+  "name": "テストマデ｜テスト前の計画とカウントダウン",
+  "short_name": "テストマデ",
+  "description": "テスト名・日程（日ごとの教科の時間割）・教科ごとの範囲（1行に1項目）・提出物を入れます。教室用：大きなカウントダウン（あと◯日）と、明日以降のテスト時間割・提出物の締め切りを全画面表示。印刷用：今日からテスト当日までのカレンダー型の学習計",
+  "id": "/test-made/",
+  "start_url": "./",
+  "scope": "./",
+  "display": "standalone",
+  "orientation": "any",
+  "background_color": "#f4f6f8",
+  "theme_color": "#9f1239",
+  "lang": "ja",
+  "icons": [
+    {
+      "src": "icon-192.png",
+      "sizes": "192x192",
+      "type": "image/png",
+      "purpose": "any maskable"
+    },
+    {
+      "src": "icon-512.png",
+      "sizes": "512x512",
+      "type": "image/png",
+      "purpose": "any maskable"
+    }
+  ]
+}
